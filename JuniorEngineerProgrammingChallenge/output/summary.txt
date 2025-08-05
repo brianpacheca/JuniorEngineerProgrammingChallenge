@@ -1,0 +1,24 @@
+ Products In Stock & Price > Threshold:
+┌─────────┬─────────────┬───────┬───────────────┬─────────┐
+│ (index) │ ProductName │ Price │ Category      │ InStock │
+├─────────┼─────────────┼───────┼───────────────┼─────────┤
+│ 0       │ 'Laptop'    │ 1500  │ 'Electronics' │ true    │
+│ 1       │ 'Monitor'   │ 220   │ 'Electronics' │ true    │
+└─────────┴─────────────┴───────┴───────────────┴─────────┘
+
+ Products by Category:
+- Electronics: 3
+- Home: 1
+- Furniture: 1
+-  Electronics: 1
+
+ Top Expensive Products:
+┌─────────┬─────────────┬───────┬────────────────┬─────────┐
+│ (index) │ ProductName │ Price │ Category       │ InStock │
+├─────────┼─────────────┼───────┼────────────────┼─────────┤
+│ 0       │ 'Laptop'    │ 1500  │ 'Electronics'  │ true    │
+│ 1       │ 'Test'      │ 240   │ ' Electronics' │ false   │
+│ 2       │ 'Monitor'   │ 220   │ 'Electronics'  │ true    │
+│ 3       │ 'Chair'     │ 80    │ 'Furniture'    │ true    │
+│ 4       │ 'Keyboard'  │ 50    │ 'Electronics'  │ true    │
+└─────────┴─────────────┴───────┴────────────────┴─────────┘
